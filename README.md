@@ -105,5 +105,8 @@ AI-Video-Assistant/
 Create a `.env` file in the root directory to store your API keys:
 ```env
 MISTRAL_API_KEY=your_mistral_api_key_here
+WHISPER_MODEL = "small"
+SARVAM_API_KEY =your_sarvam_api_key_here
+SARVAM_MODEL = "saaras:v2.5"
 ```
 *(The LLM orchestration uses Mistral AI by default; make sure your API key is correctly configured for summaries and RAG chat functionality).*
